@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>设计师个人网站 - 联系方式</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">DESIGNER</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="portfolio.html">个人作品</a></li>
+        <li><a href="resume.html">个人履历</a></li>
+        <li><a href="contact.html" class="active">联系方式</a></li>
+      </ul>
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 页面标题 -->
+  <section class="container">
+    <div class="section-title">
+      <h2>联系方式</h2>
+      <p>期待与您合作 · 共创美好设计</p>
+    </div>
+
+    <div class="grid grid-2">
+      <!-- 联系信息 -->
+      <div class="card">
+        <h3 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.5rem;">联系我</h3>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <h4 style="margin-bottom: 0.25rem; color: var(--text-dark);">电子邮箱</h4>
+              <p style="color: var(--text-light);">designer@example.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <h4 style="margin-bottom: 0.25rem; color: var(--text-dark);">手机号码</h4>
+              <p style="color: var(--text-light);">+86 123 4567 8900</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">💬</div>
+            <div>
+              <h4 style="margin-bottom: 0.25rem; color: var(--text-dark);">微信</h4>
+              <p style="color: var(--text-light);">Designer_WeChat</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4 style="margin-bottom: 0.25rem; color: var(--text-dark);">所在地</h4>
+              <p style="color: var(--text-light);">上海市浦东新区</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 2rem;">
+          <h4 style="margin-bottom: 1rem; color: var(--text-dark);">社交媒体</h4>
+          <div class="social-links" style="justify-content: flex-start;">
+            <a href="#" title="微信">💬</a>
+            <a href="#" title="微博">📱</a>
+            <a href="#" title="Behance">🎨</a>
+            <a href="#" title="Dribbble">🏀</a>
+            <a href="#" title="LinkedIn">💼</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 联系表单 -->
+      <div class="card">
+        <h3 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.5rem;">发送消息</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">姓名</label>
+            <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" name="email" placeholder="请输入您的邮箱" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">电话</label>
+            <input type="tel" id="phone" name="phone" placeholder="请输入您的联系电话">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">主题</label>
+            <input type="text" id="subject" name="subject" placeholder="请简要描述合作意向" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">留言内容</label>
+            <textarea id="message" name="message" placeholder="请详细描述您的需求..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn" style="width: 100%;">发送消息</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- 工作时间 -->
+    <div class="card" style="margin-top: 2rem; text-align: center;">
+      <h3 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;">工作时间</h3>
+      <p style="color: var(--text-light); font-size: 1.1rem;">周一至周五：9:00 - 18:00</p>
+      <p style="color: var(--text-light); font-size: 1.1rem;">周末及节假日：请留言，我会尽快回复</p>
+    </div>
+
+    <!-- 常见问题 -->
+    <div class="card" style="margin-top: 2rem;">
+      <h3 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.5rem;">常见问题</h3>
+      <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <div>
+          <h4 style="margin-bottom: 0.5rem; color: var(--text-dark);">Q: 设计服务的收费方式是怎样的？</h4>
+          <p style="color: var(--text-light);">A: 根据项目类型、复杂度和工作量进行报价。品牌全案设计、UI/UX 设计、平面设计等不同类别有不同的收费标准。欢迎咨询获取详细报价。</p>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 0.5rem; color: var(--text-dark);">Q: 一般项目的完成周期是多久？</h4>
+          <p style="color: var(--text-light);">A: 小型设计项目（如 Logo 设计）通常需要 1-2 周；中型项目（如品牌 VI 设计）需要 2-4 周；大型项目（如品牌全案）可能需要 1-3 个月。具体周期根据项目需求而定。</p>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 0.5rem; color: var(--text-dark);">Q: 可以提供上门服务吗？</h4>
+          <p style="color: var(--text-light);">A: 可以根据项目需要安排上门沟通会议。前期需求沟通建议面对面交流，以确保准确理解客户需求。后续工作主要在线上进行，定期汇报进度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="social-links">
+      <a href="#" title="微信">💬</a>
+      <a href="#" title="微博">📱</a>
+      <a href="#" title="Behance">🎨</a>
+      <a href="#" title="Dribbble">🏀</a>
+    </div>
+    <p>&copy; 2024 Designer. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

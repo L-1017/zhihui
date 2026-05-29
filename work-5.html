@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI设计 - 网页设计 | 设计师个人网站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">DESIGNER</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="portfolio.html">个人作品</a></li>
+        <li><a href="resume.html">个人履历</a></li>
+        <li><a href="contact.html">联系方式</a></li>
+      </ul>
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="work-detail-container">
+    <div class="work-detail-wrapper">
+      <div class="work-images">
+        <img src="image/7.webp" alt="作品图片1" class="work-image zoomable">
+        <img src="image/9.webp" alt="作品图片2" class="work-image zoomable">
+        <img src="image/11.webp" alt="作品图片3" class="work-image zoomable">
+        <img src="image/12.webp" alt="作品图片4" class="work-image zoomable">
+      </div>
+
+      <div class="work-info">
+        <div class="work-info-card">
+          <a href="portfolio.html" class="btn btn-outline back-btn">← 返回作品列表</a>
+          <h1 class="work-title">企业官网 Redesign</h1>
+          <div class="work-tags">
+            <span class="tag">UI 设计</span>
+            <span class="tag">网页设计</span>
+            <span class="tag">企业官网</span>
+          </div>
+
+          <div class="info-section">
+            <h3 class="section-title">作品背景</h3>
+            <p class="section-content">
+              为某传统企业进行官网 redesign 项目。原有网站设计陈旧，信息架构混乱，用户体验不佳。客户希望通过全新设计提升品牌形象和用户体验。
+            </p>
+          </div>
+
+          <div class="info-section">
+            <h3 class="section-title">作品介绍</h3>
+            <p class="section-content">
+              项目周期：2024年5月 - 2024年7月<br>
+              项目规模：企业官网 redesign<br>
+              团队规模：UI 设计师 + 前端开发<br>
+              最终成果：网页设计稿10+页、设计规范文档、前端代码实现
+            </p>
+          </div>
+
+          <div class="info-section">
+            <h3 class="section-title">设计思路</h3>
+            <p class="section-content">
+              <strong>设计理念：</strong>"专业、可信、现代"。通过简洁的设计语言，传达企业的专业形象。<br><br>
+              <strong>色彩选择：</strong>以蓝色为主色调，传达信任感和专业精神，搭配灰色系保持稳重。<br><br>
+              <strong>排版逻辑：</strong>清晰的信息层级，大量留白，提升阅读舒适度。<br><br>
+              <strong>创意亮点：</strong>采用视差滚动效果和微交互动画，提升页面的现代感和交互体验。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="image-overlay" id="imageOverlay">
+    <button class="close-btn" id="closeOverlay">×</button>
+    <img src="" alt="放大图片" id="overlayImage">
+  </div>
+
+  <footer class="footer">
+    <div class="social-links">
+      <a href="#" title="微信">💬</a>
+      <a href="#" title="微博">📱</a>
+      <a href="#" title="Behance">🎨</a>
+      <a href="#" title="Dribbble">🏀</a>
+    </div>
+    <p>&copy; 2024 Designer. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

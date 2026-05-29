@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>品牌设计 - 企业形象 | 设计师个人网站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">DESIGNER</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="portfolio.html">个人作品</a></li>
+        <li><a href="resume.html">个人履历</a></li>
+        <li><a href="contact.html">联系方式</a></li>
+      </ul>
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 作品详情容器 -->
+  <div class="work-detail-container">
+    <div class="work-detail-wrapper">
+      <!-- 左侧：作品图片展示区 -->
+      <div class="work-images">
+        <img src="image/7.webp" alt="作品图片1" class="work-image zoomable">
+        <img src="image/8.webp" alt="作品图片2" class="work-image zoomable">
+        <img src="image/9.webp" alt="作品图片3" class="work-image zoomable">
+        <img src="image/10.webp" alt="作品图片4" class="work-image zoomable">
+      </div>
+
+      <!-- 右侧：作品信息区 -->
+      <div class="work-info">
+        <div class="work-info-card">
+          <!-- 返回按钮 -->
+          <a href="javascript:void(0)" onclick="goBack()" class="btn btn-outline back-btn">← 返回</a>
+
+          <!-- 主标题 -->
+          <h1 class="work-title">企业形象品牌设计</h1>
+
+          <!-- 作品分类标签 -->
+          <div class="work-tags">
+            <span class="tag">品牌设计</span>
+            <span class="tag">VI 系统</span>
+            <span class="tag">科技行业</span>
+          </div>
+
+          <!-- 作品背景 -->
+          <div class="info-section">
+            <h3 class="section-title">作品背景</h3>
+            <p class="section-content">
+              本项目为一家科技创新企业提供完整的品牌形象设计服务。客户希望通过全新的品牌视觉系统，传达公司创新、专业、可靠的品牌调性，提升在行业内的辨识度和影响力。项目涵盖 Logo 设计、VI 系统搭建、办公物料设计等多个维度。
+            </p>
+          </div>
+
+          <!-- 作品介绍 -->
+          <div class="info-section">
+            <h3 class="section-title">作品介绍</h3>
+            <p class="section-content">
+              项目周期：2024年1月 - 2024年3月<br>
+              项目规模：品牌全案设计<br>
+              团队规模：1名主设计师 + 1名助理设计师<br>
+              最终成果：Logo 设计2套、VI 手册1本、办公物料设计10+项、品牌应用延展设计
+            </p>
+          </div>
+
+          <!-- 设计思路 -->
+          <div class="info-section">
+            <h3 class="section-title">设计思路</h3>
+            <p class="section-content">
+              <strong>设计理念：</strong>以"连接、创新、未来"为核心设计理念，通过简洁的几何图形组合，表达科技企业的专业形象。<br><br>
+              <strong>色彩选择：</strong>采用清冷蓝调作为主色调，搭配渐变效果，传达科技感和信任感。辅助色选用浅灰色和白色，保持整体视觉的干净简洁。<br><br>
+              <strong>排版逻辑：</strong>采用现代简约的排版风格，字间距和行间距经过精心调整，确保阅读舒适度。<br><br>
+              <strong>创意亮点：</strong>Logo 设计融合了字母变形和几何图形，形成独特的视觉符号，同时具备良好的可扩展性，适用于各种应用场景。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 图片放大遮罩层 -->
+  <div class="image-overlay" id="imageOverlay">
+    <button class="close-btn" id="closeOverlay">×</button>
+    <img src="" alt="放大图片" id="overlayImage">
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="social-links">
+      <a href="#" title="微信">💬</a>
+      <a href="#" title="微博">📱</a>
+      <a href="#" title="Behance">🎨</a>
+      <a href="#" title="Dribbble">🏀</a>
+    </div>
+    <p>&copy; 2024 Designer. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

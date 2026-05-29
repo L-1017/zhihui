@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>b端 - 企业管理系统 | 设计师个人网站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">DESIGNER</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="portfolio.html">个人作品</a></li>
+        <li><a href="resume.html">个人履历</a></li>
+        <li><a href="contact.html">联系方式</a></li>
+      </ul>
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="work-detail-container">
+    <div class="work-detail-wrapper">
+      <div class="work-images">
+        <img src="image/8.webp" alt="作品图片1" class="work-image zoomable">
+        <img src="image/10.webp" alt="作品图片2" class="work-image zoomable">
+        <img src="image/11.webp" alt="作品图片3" class="work-image zoomable">
+        <img src="image/12.webp" alt="作品图片4" class="work-image zoomable">
+      </div>
+
+      <div class="work-info">
+        <div class="work-info-card">
+          <a href="javascript:void(0)" onclick="goBack()" class="btn btn-outline back-btn">← 返回</a>
+          <h1 class="work-title">企业级管理系统</h1>
+          <div class="work-tags">
+            <span class="tag">b端</span>
+            <span class="tag">管理系统</span>
+            <span class="tag">数据可视化</span>
+          </div>
+
+          <div class="info-section">
+            <h3 class="section-title">作品背景</h3>
+            <p class="section-content">
+              为大型企业开发综合管理系统，涵盖数据可视化、用户管理、报表生成等核心功能。客户需要一个高效、直观的管理平台，帮助管理层快速获取关键数据和进行决策。
+            </p>
+          </div>
+
+          <div class="info-section">
+            <h3 class="section-title">作品介绍</h3>
+            <p class="section-content">
+              项目周期：2024年7月 - 2024年9月<br>
+              项目规模：企业级管理系统全流程设计<br>
+              团队规模：UI 设计师 + 前端开发 + 后端开发<br>
+              最终成果：高保真设计稿30+页、设计规范文档、前端代码实现
+            </p>
+          </div>
+
+          <div class="info-section">
+            <h3 class="section-title">设计思路</h3>
+            <p class="section-content">
+              <strong>设计理念：</strong>"高效、清晰、专业"。通过简洁的界面设计和清晰的信息架构，提升用户工作效率。<br><br>
+              <strong>色彩选择：</strong>以蓝色为主色调，传达专业和信任感，搭配中性灰色保持界面稳重。<br><br>
+              <strong>排版逻辑：</strong>采用模块化布局，信息层级清晰，重要数据突出显示。<br><br>
+              <strong>创意亮点：</strong>创新的数据可视化组件设计，让复杂数据一目了然；智能的交互设计，减少操作步骤。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="image-overlay" id="imageOverlay">
+    <button class="close-btn" id="closeOverlay">×</button>
+    <img src="" alt="放大图片" id="overlayImage">
+  </div>
+
+  <footer class="footer">
+    <div class="social-links">
+      <a href="#" title="微信">💬</a>
+      <a href="#" title="微博">📱</a>
+      <a href="#" title="Behance">🎨</a>
+      <a href="#" title="Dribbble">🏀</a>
+    </div>
+    <p>&copy; 2024 Designer. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

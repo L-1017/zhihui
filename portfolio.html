@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>设计师个人网站 - 个人作品</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">DESIGNER</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="portfolio.html" class="active">个人作品</a></li>
+        <li><a href="resume.html">个人履历</a></li>
+        <li><a href="contact.html">联系方式</a></li>
+      </ul>
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 页面标题 -->
+  <section class="container">
+    <div class="section-title">
+      <h2>个人作品</h2>
+      <p>精心打造的每一个设计项目</p>
+    </div>
+
+    <!-- 作品分类筛选 -->
+    <div style="text-align: center; margin-bottom: 2rem;">
+      <button class="btn active-filter" style="margin: 0.5rem;">全部</button>
+      <button class="btn btn-outline" style="margin: 0.5rem;">app</button>
+      <button class="btn btn-outline" style="margin: 0.5rem;">官网</button>
+      <button class="btn btn-outline" style="margin: 0.5rem;">b端</button>
+      <button class="btn btn-outline" style="margin: 0.5rem;">h5页面</button>
+      <button class="btn btn-outline" style="margin: 0.5rem;">banner</button>
+      <button class="btn btn-outline" style="margin: 0.5rem;">品牌相关</button>
+      <button class="btn btn-outline" style="margin: 0.5rem;">视频</button>
+    </div>
+
+    <!-- 作品展示 -->
+    <div class="grid grid-3">
+      <a href="work-1.html" class="card portfolio-card" data-category="brand">
+        <img src="image/1.webp" alt="品牌设计项目" class="portfolio-image">
+        <h3>品牌设计 - 企业形象</h3>
+        <p>为科技公司打造的现代化品牌形象，包括 Logo 设计、VI 系统、名片设计等全套视觉识别系统。</p>
+      </a>
+
+      <a href="work-2.html" class="card portfolio-card" data-category="app">
+        <img src="image/2.webp" alt="UI设计项目" class="portfolio-image">
+        <h3>app - 移动应用</h3>
+        <p>电商平台移动应用界面设计，注重用户体验，简化购物流程，提升转化率。</p>
+      </a>
+
+      <a href="work-3.html" class="card portfolio-card" data-category="banner">
+        <img src="image/3.webp" alt="平面设计项目" class="portfolio-image">
+        <h3>banner - 宣传海报</h3>
+        <p>文化活动宣传海报设计，运用大胆的配色和创意构图，吸引目标受众关注。</p>
+      </a>
+
+      <a href="work-5.html" class="card portfolio-card" data-category="website">
+        <img src="image/4.webp" alt="网页设计项目" class="portfolio-image">
+        <h3>官网 - 网页设计</h3>
+        <p>企业官网 redesign 项目，优化信息架构，提升视觉美感和用户体验。</p>
+      </a>
+
+      <a href="work-7.html" class="card portfolio-card" data-category="b2b">
+        <img src="image/5.webp" alt="B端设计项目" class="portfolio-image">
+        <h3>b端 - 企业管理系统</h3>
+        <p>企业级管理系统界面设计，提升工作效率和数据可视化体验。</p>
+      </a>
+
+      <a href="work-8.html" class="card portfolio-card" data-category="h5">
+        <img src="image/6.png" alt="H5页面设计" class="portfolio-image">
+        <h3>h5页面 - 营销活动页</h3>
+        <p>移动端H5营销活动页面设计，注重交互体验和转化效果。</p>
+      </a>
+
+      <a href="work-9.html" class="card portfolio-card" data-category="video">
+        <img src="image/shulin.webp" alt="视频设计项目" class="portfolio-image">
+        <h3>视频 - 品牌宣传片</h3>
+        <p>企业品牌宣传片设计制作，传递品牌价值和核心理念。</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="social-links">
+      <a href="#" title="微信">💬</a>
+      <a href="#" title="微博">📱</a>
+      <a href="#" title="Behance">🎨</a>
+      <a href="#" title="Dribbble">🏀</a>
+    </div>
+    <p>&copy; 2024 Designer. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
